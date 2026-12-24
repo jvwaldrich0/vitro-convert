@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Service
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+X-KDE-Protocols=file
+MimeType=application/vnd.oasis.opendocument.text;application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/msword;application/rtf;text/markdown;text/html;application/epub+zip;application/vnd.oasis.opendocument.spreadsheet;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel;text/csv;application/vnd.oasis.opendocument.presentation;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.ms-powerpoint;
+Icon=@APP_ID@
+Actions=convert;
+
+[Desktop Action convert]
+Name=Convert…
+Name[es]=Convertir…
+Name[pt]=Converter…
+Icon=@APP_ID@
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/vitro-convert %F

@@ -1,0 +1,17 @@
+# No MimeType on purpose: where no default was chosen, the last one to be installed would become it
+[Desktop Entry]
+Type=Application
+Name=Vitro Convert
+GenericName=File converter
+GenericName[es]=Conversor de archivos
+GenericName[pt]=Conversor de arquivos
+Comment=Convert pictures, videos, audio, PDF and documents
+Comment[es]=Convierte imágenes, vídeos, audio, PDF y documentos
+Comment[pt]=Converta imagens, vídeos, áudio, PDF e documentos
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/vitro-convert %F
+Icon=@APP_ID@
+Terminal=false
+StartupNotify=true
+StartupWMClass=vitro-convert
+Categories=Qt;KDE;Utility;
+Keywords=convert;converter;picture;video;audio;pdf;mp3;mp4;jpg;png;webp;vitro;converter;conversor;imagem;convertir;imagen;
