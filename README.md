@@ -77,7 +77,7 @@ With [Dynamic Island](https://github.com/jvwaldrich0/dynamic-island) the progres
 
 ## Not here
 
-Choosing the format for each file by itself, trimming, cropping, joining several files into one, renaming by a pattern, bitrates and other fine settings, watermarks, text from scanned pages (OCR), downloading videos, converting on a server, and watching a folder. PDF to DOCX isn't here either: what comes out is rarely good.
+Choosing the format for each file by itself, trimming, turning, cropping, joining several files into one, renaming by a pattern, bitrates and other fine settings, watermarks, text from scanned pages (OCR), downloading videos, converting on a server, and watching a folder. PDF to DOCX isn't here either: what comes out is rarely good.
 
 ## Install
 
